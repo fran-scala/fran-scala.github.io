@@ -1,0 +1,1 @@
+const themeSelect=document.getElementById("theme-select");if(themeSelect){themeSelect.value=document.documentElement.dataset.theme;themeSelect.addEventListener("change",()=>{document.documentElement.dataset.theme=themeSelect.value;try{localStorage.setItem("site-theme",themeSelect.value)}catch(e){}});}

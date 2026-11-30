@@ -1,5 +1,7 @@
 # Academic website
 
-Static HTML and CSS. No build dependencies.
+Static HTML and CSS with a theme selector. No build dependencies.
 
-Preview with `python3 -m http.server 8000` from the repository root, then open port 8000. To publish with GitHub Pages, choose Deploy from a branch, select the desired branch and / (root). Update publication entries in index.html.
+Preview with `python3 -m http.server 8000` from the repository root. Publish with GitHub Pages, deploying from the chosen branch and root directory.
+
+Pages: home (`index.html`), `research/`, `publications/`, `experience/`, `talks/`, `contact/`. Shared CSS and theme logic are in `styles.css` and `theme.js`. When adding publications, update the full publication list and homepage selection as needed.
